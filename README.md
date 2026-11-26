@@ -3,7 +3,7 @@
   <h1>CatchIt (FeederMY)</h1>
   <p>Real-time Malaysian public bus tracker and departure alarm for Android.</p>
   <p>
-    <a href="https://github.com/shintodd/FeederMY/releases/latest"><strong>Download Latest APK (v1.3.2)</strong></a>
+    <a href="https://github.com/shintodd/FeederMY/releases/latest"><strong>Download Latest APK (v1.3.3)</strong></a>
   </p>
 </div>
 
@@ -17,7 +17,7 @@
 - **In-App Updates**: Automatic version checks via GitHub Releases.
 
 ## Installation
-1. Download `CatchIt-v1.3.2.apk` from [Latest Releases](https://github.com/shintodd/FeederMY/releases/latest).
+1. Download `CatchIt-v1.3.3.apk` from [Latest Releases](https://github.com/shintodd/FeederMY/releases/latest).
 2. Open the `.apk` file on your Android device (Android 8.0+) and allow installation if prompted.
 
 ## Policies
